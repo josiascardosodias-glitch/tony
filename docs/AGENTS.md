@@ -12,8 +12,8 @@ repositório **público** do código (`~/projetos/tony`), e o vault My-Brain mos
 
 - **Use só o conteúdo desta pasta e o repositório do código** (`~/projetos/tony`).
 - **Nunca leia, busque, linke, copie ou cite o Cofre nem o TheForge**, mesmo quando o assunto é
-  igual. No Claude Code o `.claude/settings.json` bloqueia o acesso; o Hermes não lê esse arquivo,
-  então a regra depende de você. Buscas usam o caminho desta pasta ou de `~/projetos/tony`, nunca a
+  igual. No Claude Code o `.claude/settings.json` bloqueia o acesso; no Hermes, o hook
+  `~/.hermes/agent-hooks/my-brain-isolamento.py`. Quando ele bloquear, não contorne: avise o usuário. Buscas usam o caminho desta pasta ou de `~/projetos/tony`, nunca a
   raiz do vault `My-Brain`. As skills do segundo cérebro (`capturar`, `bom-dia`, `consultar-cerebro`,
   `fecha-o-dia`…, em `~/.hermes/skills/claude-code-imports/`) são do Cofre e não se aplicam aqui.
 - **Sem internet nesta pasta:** não use as ferramentas de busca, leitura de páginas nem navegador do
