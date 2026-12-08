@@ -1,4 +1,7 @@
-# CLAUDE.md do Tony — documentação do agente Tony
+# AGENTS.md do Tony — documentação do agente Tony
+
+Instruções para o **Hermes Agent** (migradas em 2026-12-08 do `CLAUDE.md` desta pasta, que continua
+existindo para o Claude Code).
 
 Esta pasta guarda a documentação do Tony, o agente de IA próprio do Josias: o planejamento, o diário
 de bordo, as regras do projeto e a pasta que o Tony lê (`Inteligência/`). Fica na pasta `docs/` do
@@ -9,8 +12,12 @@ repositório **público** do código (`~/projetos/tony`), e o vault My-Brain mos
 
 - **Use só o conteúdo desta pasta e o repositório do código** (`~/projetos/tony`).
 - **Nunca leia, busque, linke, copie ou cite o Cofre nem o TheForge**, mesmo quando o assunto é
-  igual. O `.claude/settings.json` bloqueia o acesso. As skills globais do segundo cérebro
-  (`capturar`, `bom-dia`, `consultar-cerebro`, `fecha-o-dia`…) são do Cofre e não se aplicam aqui.
+  igual. No Claude Code o `.claude/settings.json` bloqueia o acesso; o Hermes não lê esse arquivo,
+  então a regra depende de você. Buscas usam o caminho desta pasta ou de `~/projetos/tony`, nunca a
+  raiz do vault `My-Brain`. As skills do segundo cérebro (`capturar`, `bom-dia`, `consultar-cerebro`,
+  `fecha-o-dia`…, em `~/.hermes/skills/claude-code-imports/`) são do Cofre e não se aplicam aqui.
+- **Sem internet nesta pasta:** não use as ferramentas de busca, leitura de páginas nem navegador do
+  Hermes (no Claude Code, `WebSearch` e `WebFetch` são negados pelo `.claude/settings.json`).
 - Os wikilinks daqui só apontam para notas desta pasta.
 
 ## Regras do projeto
